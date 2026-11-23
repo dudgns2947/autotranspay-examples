@@ -41,6 +41,10 @@
 - [퀵스타트](https://www.autotranspay.com/docs) · [API 레퍼런스](https://www.autotranspay.com/docs/api) · [웹훅](https://www.autotranspay.com/docs/webhooks) · [스마트매칭](https://www.autotranspay.com/docs/matching) · [OpenAPI 스펙](https://www.autotranspay.com/api/openapi.json)
 - 운영 가이드: [PG 없이 계좌이체로 결제 받기](https://www.autotranspay.com/guides/bank-transfer-without-pg) · [입금자명이 주문자와 다를 때](https://www.autotranspay.com/guides/depositor-name-mismatch) · [입금 금액이 주문과 다를 때](https://www.autotranspay.com/guides/amount-mismatch)
 
+## MCP 서버
+
+원격 MCP 서버 주소는 `https://www.autotranspay.com/api/mcp` (Streamable HTTP, `Authorization: Bearer <API 키>`)입니다. 클라이언트별 설정은 [MCP 연동 문서](https://www.autotranspay.com/docs/mcp)에 있습니다. 이 저장소의 [`server.json`](./server.json) 은 MCP 레지스트리에 올리는 메타데이터입니다.
+
 ## 라이선스
 
 MIT. 예제 코드는 자유롭게 가져다 쓰셔도 됩니다.

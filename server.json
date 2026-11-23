@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dudgns2947/autotranspay",
+  "title": "AutoTransPay",
+  "description": "Korean bank-transfer deposit confirmation: register orders, test deposits, set up webhooks.",
+  "repository": {
+    "url": "https://github.com/dudgns2947/autotranspay-examples",
+    "source": "github"
+  },
+  "version": "2026.11.23",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.autotranspay.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <AutoTransPay API key>. Test keys (atp_test_…) work on every plan.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
