@@ -1,6 +1,6 @@
 # AutoTransPay 연동 예제
 
-[AutoTransPay](https://www.autotranspay.com)(오토페이)는 고객이 사업자 계좌로 보낸 돈을 은행 알림으로 파악해, 주문과 확실히 맞으면 자동으로 결제완료 처리하고 애매하면 알려 주는 무통장입금 자동확인 서비스입니다.
+[AutoTransPay](https://www.autotranspay.com)(오토페이)는 고객이 사업자 계좌로 보낸 돈을 은행 알림으로 파악해, 주문과 확실히 맞으면 자동으로 결제완료 처리하고 애매하면 알려 주는 무통장입금 자동확인 서비스입니다. 은행이 보내는 입금 알림(문자·앱 알림)을 읽는 방식이라 거래내역 조회(스크래핑)나 가상계좌가 아니며, 결과는 서명된 웹훅으로 알립니다. 무료 한도와 요금은 [요금제](https://www.autotranspay.com/pricing)에 있습니다.
 
 이 저장소는 쇼핑몰·예약 시스템의 서버에 AutoTransPay 를 붙이는 예제 코드입니다. 프레임워크마다 두 가지가 들어 있습니다.
 
@@ -39,7 +39,7 @@
 ## 문서
 
 - [퀵스타트](https://www.autotranspay.com/docs) · [API 레퍼런스](https://www.autotranspay.com/docs/api) · [웹훅](https://www.autotranspay.com/docs/webhooks) · [스마트매칭](https://www.autotranspay.com/docs/matching) · [OpenAPI 스펙](https://www.autotranspay.com/api/openapi.json)
-- 운영 가이드: [PG 없이 계좌이체로 결제 받기](https://www.autotranspay.com/guides/bank-transfer-without-pg) · [입금자명이 주문자와 다를 때](https://www.autotranspay.com/guides/depositor-name-mismatch) · [입금 금액이 주문과 다를 때](https://www.autotranspay.com/guides/amount-mismatch)
+- 블로그: [PG 없이 계좌이체로 결제 받기](https://www.autotranspay.com/guides/bank-transfer-without-pg) · [입금자명이 주문자와 다를 때](https://www.autotranspay.com/guides/depositor-name-mismatch) · [입금 금액이 주문과 다를 때](https://www.autotranspay.com/guides/amount-mismatch)
 
 ## MCP 서버
 
